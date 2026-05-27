@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mv1001",
+    "timestamp": "2026-03-10T17:46:00Z",
+    "sku": "SKU003",
+    "movementType": "IN",
+    "quantity": 48,
+    "warehouse": "WH1"
+  },
+  {
+    "id": "mv1002",
+    "timestamp": "2026-03-11T09:30:00Z",
+    "sku": "SKU001",
+    "movementType": "OUT",
+    "quantity": 12,
+    "warehouse": "WH2"
+  },
+  {
+    "id": "mv1003",
+    "timestamp": "2026-03-11T11:15:00Z",
+    "sku": "SKU002",
+    "movementType": "IN",
+    "quantity": 30,
+    "warehouse": "WH1"
+  },
+  {
+    "id": "mv1004",
+    "timestamp": "2026-03-12T14:20:00Z",
+    "sku": "SKU001",
+    "movementType": "OUT",
+    "quantity": 8,
+    "warehouse": "WH3"
+  },
+  {
+    "id": "mv1005",
+    "timestamp": "2026-03-13T08:45:00Z",
+    "sku": "SKU004",
+    "movementType": "IN",
+    "quantity": 70,
+    "warehouse": "WH2"
+  },
+  {
+    "id": "mv1006",
+    "timestamp": "2026-03-14T16:00:00Z",
+    "sku": "SKU003",
+    "movementType": "OUT",
+    "quantity": 20,
+    "warehouse": "WH1"
+  },
+  {
+    "id": "mv1007",
+    "timestamp": "2026-03-15T10:10:00Z",
+    "sku": "SKU005",
+    "movementType": "IN",
+    "quantity": 55,
+    "warehouse": "WH2"
+  },
+  {
+    "id": "mv1008",
+    "timestamp": "2026-03-16T13:50:00Z",
+    "sku": "SKU002",
+    "movementType": "OUT",
+    "quantity": 14,
+    "warehouse": "WH3"
+  }
+]
